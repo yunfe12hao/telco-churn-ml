@@ -1,0 +1,5 @@
+TenureGroup,Customers,Churned,Observed ChurnRate,Mean OOF Risk,SelectedCustomers,ContactRate
+0-12 months,1737,822,0.473230,0.453158,410,0.236039
+13-24 months,818,234,0.286064,0.331473,76,0.092910
+25-48 months,1290,261,0.202326,0.220961,14,0.010853
+49+ months,1789,178,0.099497,0.085678,0,0.000000

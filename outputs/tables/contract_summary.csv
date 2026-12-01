@@ -1,0 +1,4 @@
+Contract,Customers,Churned,Observed ChurnRate,Mean OOF Risk,SelectedCustomers,ContactRate
+Month-to-month,3102,1326,0.427466,0.427820,500,0.161186
+One year,1173,130,0.110827,0.110741,0,0.000000
+Two year,1359,39,0.028698,0.029140,0,0.000000

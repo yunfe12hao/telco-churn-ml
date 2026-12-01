@@ -1,0 +1,17 @@
+# -*- coding: utf-8 -*-
+# 已验证的依赖版本。复现环境使用 Windows 上的 Python 3.12.4（venv 与 conda base 均验证）。
+# 建模与绘图
+ipykernel==6.28.0
+ipython==8.25.0
+joblib==1.4.2
+matplotlib==3.8.4
+matplotlib-inline==0.1.6
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.4.2
+scipy==1.13.1
+threadpoolctl==2.2.0
+# Notebook 全量执行与测试工具
+nbclient==0.8.0
+nbconvert==7.10.0
+pytest==7.4.4

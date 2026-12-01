@@ -1,0 +1,4 @@
+Contract,Customers,Churned,ChurnRate,AvgMonthlyCharges
+Month-to-month,3102,1326,0.427500,66.490000
+One year,1173,130,0.110800,65.500000
+Two year,1359,39,0.028700,60.870000

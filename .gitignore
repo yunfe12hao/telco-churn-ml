@@ -1,0 +1,36 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# local secrets (never committed)
+.env
+.env.*
+!.env.example
+
+# generated local database (rebuildable from notebook 04)
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.db-journal
+
+# raw dataset: license not confirmed, downloaded locally (see data/README.md)
+data/*.csv
+data/*.xlsx
+data/*.zip
+
+# pre-refactor notebook kept as a local rollback copy only
+notebooks/03_modeling_before_refactor.ipynb
+
+# scratch files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
