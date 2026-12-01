@@ -3,12 +3,13 @@
 ## 1. Overall status
 
 - **Technical delivery: PASS** (A01–A10, A12 pass; A11 limited to local-only actions by design)
-- **Git / publication status:** local repository initialised (`git init`), **no commit, no tag,
-  no remote configured, nothing pushed**. `GitHub publication: NOT RUN — awaiting explicit
-  user approval`.
+- **Git / publication status:** **published** with explicit user approval on 2026-12-01 to
+  <https://github.com/yunfe12hao/telco-churn-ml> (public), branch `main`, commit
+  `5ea17e7` (48 files). No tag was created (user decision). No force-push, no history
+  rewrite; nothing else was pushed.
 - **Date:** 2026-12-01
-- **Repository:** `C:\Users\z\Desktop\机器学习\telco-churn-ml` (branch `master`, no commits yet,
-  `git remote -v` empty)
+- **Repository:** `C:\Users\z\Desktop\机器学习\telco-churn-ml` (branch `main`, 1 commit,
+  remote `origin` → the URL above)
 - **Environment (verified):** Windows 11, Python 3.12.4, pandas 2.2.2, scikit-learn 1.4.2,
   numpy 1.26.4, matplotlib 3.8.4, scipy 1.13.1, pytest 7.4.4, nbconvert 7.10.0, nbclient 0.8.0.
   Clean isolated env `C:\Users\z\AppData\Local\Temp\telco-delivery-venv` (venv built from the
@@ -178,7 +179,7 @@ to the previous run.
 | A08 Bilingual README | PASS | Both files complete, identical section set, key figures present the same number of times in both (checked), reciprocal links | none |
 | A09 Structure & code quality | PASS | No new modules/CLI/refactor; only export cells added; `data.py` error path made explicit | `Logistic_Regression_学习笔记.md` was deleted by the user; `Logistic Regression.png` stays in the repo as an intentional root asset |
 | A10 Security & license | PASS (with caveat) | No absolute paths/keys/tokens found by scan; raw CSV + SQLite ignored; data license unverified → not redistributed; **user decision 2026-12-01: keep all 26 embedded screenshots unchanged** | third-party copyright risk of the 26 screenshots is knowingly accepted by the repository owner — see §9 |
-| A11 Git & publication | PASS (local only) | Repo initialised, ignore rules verified with `git check-ignore`, file inventory reviewed; no commit/tag/push | commit/tag and GitHub publication need explicit approval |
+| A11 Git & publication | PASS | Ignore rules verified with `git check-ignore`; 48-file inventory reviewed; user-approved commit `5ea17e7` on `main` pushed to the public repository; remote ref equals local `HEAD`; no tag | none (tag intentionally skipped) |
 | A12 Interview material | PASS | `docs/project_presentation.md` with EN/ZH scripts (30/30/45/45/30 s) + 8 Q&A | user still has to practise delivery |
 
 ## 8. Data, limitations and publication safety
@@ -201,32 +202,24 @@ to the previous run.
   `[English](README.md) | 简体中文`. Both contain the same 10 sections, the same 8 figures and
   8 tables, the same metric values (spot-checked 16 key numbers: identical occurrence counts in
   both files) and the same seven limitation statements.
-- **Git commit/tag status and authorization:** repository initialised, **0 commits, 0 tags, no
-  remote, nothing pushed**. No local commit/tag was requested in this round, so none was made.
-- **GitHub publication status:** `NOT RUN — awaiting explicit user approval`.
-- **Proposed target for approval (all fields need user confirmation):**
-  - owner / repository name: **unknown** (user to decide)
-  - remote URL: **none configured**
-  - target branch: `master` (current default) or `main` — user to confirm
-  - visibility: **user to choose (public/private)**; nothing assumed
-  - file scope to be committed: the 48 files listed by `git status --porcelain -uall`
-    (READMEs, docs, notebooks, `src/`, `tests/`, `outputs/figures`, `outputs/tables`,
-    `pyproject.toml`, `requirements-lock.txt`, `.gitignore`, `data/README.md`, plus the
-    pre-existing root asset `Logistic Regression.png`)
-  - commands that would be run **only after approval**:
-    ```powershell
-    git add <reviewed paths>
-    git commit -m "Complete Telco Churn modeling and business analysis"
-    git tag -a v1.0.0 -m "First complete Telco Churn project"
-    git remote add origin <approved URL>
-    git push -u origin <approved branch>
-    ```
+- **Git status and authorization:** user approved commit + push on 2026-12-01; one root
+  commit `5ea17e7` (“Complete Telco Churn modeling and business analysis”, 48 files,
+  13,774 insertions), branch renamed `master` → `main` before pushing, **no tag created**
+  (user decision), remote `origin` set to the approved URL, `main` tracking `origin/main`.
+- **GitHub publication status:** **DONE** — public repository
+  <https://github.com/yunfe12hao/telco-churn-ml>; remote `refs/heads/main` verified equal to
+  local `HEAD` (`git ls-remote`), README and `outputs/figures/` verified rendered on GitHub.
+  The push required a one-off proxy flag (`-c http.proxy=http://127.0.0.1:7892`) because the
+  direct HTTPS connection to GitHub was reset; no global git configuration was changed.
+- **Published scope:** exactly the 48 reviewed files (READMEs, docs, notebooks, `src/`,
+  `tests/`, `outputs/figures`, `outputs/tables`, `pyproject.toml`, `requirements-lock.txt`,
+  `.gitignore`, `data/README.md`, and the root asset `Logistic Regression.png`); raw CSV,
+  SQLite database, caches and the pre-refactor notebook backup are excluded.
 
 ## 9. Blockers, deviations and residual risks
 
-- **Unexecuted checks and reason:** GitHub publication (never authorised); `git commit`/`tag`
-  (never authorised); no isolated-environment check on a fresh machine (only a fresh venv on
-  this machine).
+- **Unexecuted checks and reason:** tag `v1.0.0` (declined by the user, not applicable); no
+  isolated-environment check on a fresh machine (only a fresh venv on this machine).
 - **Deviations from the guide (all deliberate, none affecting results):**
   1. The isolated environment was created in `%TEMP%` instead of `.venv/` inside the repo: the
      project path contains non-ASCII characters that broke PowerShell argument passing for
@@ -256,7 +249,7 @@ to the previous run.
 - **Local portfolio is ready.** Installation, notebooks, figures, tables, SQLite, unit tests,
   regression checks and both READMEs were actually executed and verified in this round; the
   results reproduce the historical reference within the agreed tolerances.
-- **What remains before publication:** only the approval steps — explicit approval for the
-  local commit/tag and for the GitHub remote, visibility and push (the screenshot and root-file
-  questions were settled by the user on 2026-12-01). `v1.0.0` would mean "first complete
-  portfolio version", not production readiness.
+- **Published.** The repository is public at <https://github.com/yunfe12hao/telco-churn-ml>
+  (branch `main`, commit `5ea17e7`, no tag). Only optional polish remains (repository
+  description, topics, a licence decision) plus the user's own practice of the interview
+  script. No release tag was created, so no "v1.0.0" production implication is made.
